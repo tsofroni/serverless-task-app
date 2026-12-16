@@ -218,3 +218,9 @@ Full write-up: [Lessons Learned](docs/project-management/lessons-learned.md) and
 - Terraform/IaC migration
 - Monitoring dashboards
 - Custom domain with ACM
+
+---
+
+## 📄 License
+
+[MIT](LICENSE)

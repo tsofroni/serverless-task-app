@@ -10,7 +10,7 @@ The API was tested using Postman.
 
 POST /tasks
 
-[Successful POST Request](screenshots/postman/postman-create-task-success.png)
+[Successful POST Request](../screenshots/postman/postman-create-task-success.png)
 
 ---
 
@@ -18,7 +18,7 @@ POST /tasks
 
 GET /tasks
 
-[Successful GET Request](screenshots/postman/postman-get-task-success.png)
+[Successful GET Request](../screenshots/postman/postman-get-task-success.png)
 
 ---
 
@@ -26,7 +26,7 @@ GET /tasks
 
 GET /tasks/{taskId}
 
-[Successful GET by ID Request](screenshots/postman/postman-get-task-by-id-success.png)
+[Successful GET by ID Request](../screenshots/postman/postman-get-task-by-id-success.png)
 
 ---
 
@@ -34,7 +34,7 @@ GET /tasks/{taskId}
 
 PUT /tasks/{taskId}
 
-[Successful PUT Request](screenshots/postman/postman-update-task-success.png)
+[Successful PUT Request](../screenshots/postman/postman-update-task-success.png)
 
 ---
 
@@ -42,7 +42,7 @@ PUT /tasks/{taskId}
 
 DELETE /tasks/{taskId}
 
-[Successful DELETE Request](screenshots/postman/postman-delete-task-success.png)
+[Successful DELETE Request](../screenshots/postman/postman-delete-task-success.png)
 
 ---
 
@@ -52,7 +52,7 @@ DELETE /tasks/{taskId}
 
 Expected: 401 Unauthorized
 
-[Expired Token Error](screenshots/postman/postman-expired-token-error.png)
+[Expired Token Error](../screenshots/postman/postman-expired-token-error.png)
 
 ---
 
@@ -60,7 +60,7 @@ Expected: 401 Unauthorized
 
 Expected: 404 Not Found
 
-[Task not found Error](screenshots/postman/postman-task-not-found-error.png)
+[Task not found Error](../screenshots/postman/postman-task-not-found-error.png)
 
 ---
 
@@ -68,7 +68,7 @@ Expected: 404 Not Found
 
 Expected: 400 Bad Request
 
-[Invalid JSON](screenshots/postman/postman-create-task-validation-error.png)
+[Invalid JSON](../screenshots/postman/postman-create-task-validation-error.png)
 
 ---
 

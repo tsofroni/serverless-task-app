@@ -24,7 +24,7 @@ This project uses a fully serverless architecture on AWS.
 - API Gateway verifies token
 - Lambda receives user identity from claims
 
-[Successful Request with Authorization Header](screenshots/postman/postman-create-task-success.png)
+[Successful Request with Authorization Header](../screenshots/postman/postman-create-task-success.png)
 
 ---
 
@@ -57,4 +57,4 @@ Handles authentication and user management.
 - Logs available in CloudWatch
 - Errors and requests can be traced
 
-[CloudWatch Logs](screenshots/logs/cloudwatch-api-logs)
+[CloudWatch Logs](../screenshots/logs/cloudwatch-api-logs.png)

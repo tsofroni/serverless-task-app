@@ -21,7 +21,7 @@ Only authenticated users can access the API.
 - API Gateway validates token using Cognito Authorizer
 - Lambda extracts userId from token (sub claim)
 
-[Cognito User Pool Overview](screenshots/auth/cognito-user-pool-overview.png)
+[Cognito User Pool Overview](../docs/screenshots/auth/cognito-user-pool-overview.png)
 
 ---
 
@@ -74,7 +74,7 @@ The API returns:
 - 404 → resource not found
 - 500 → internal error
 
-[404 Task not found](screenshots/postman/postman-not-found-error.png)
+[404 Task not found](../docs/screenshots/postman/postman-task-not-found-error.png)
 
 ---
 
@@ -86,4 +86,4 @@ Tested via Postman with:
 - expired token → 401
 - deleted task → 404
 
-[Erfolgreicher GET /tasks](screenshots/postman/postman-get-task-success.png)
+[Erfolgreicher GET /tasks](../docs/screenshots/postman/postman-get-task-success.png)

@@ -301,7 +301,7 @@ export default function App() {
                 onOnlyMineChange={setOnlyMine}
                 visibleCount={filteredTasks.length}
                 totalCount={tasks.length}
-                onCrateTask={() => setIsCreateModalOpen(true)}
+                onCreateTask={() => setIsCreateModalOpen(true)}
               />
 
               <KanbanBoard
